@@ -5,5 +5,3 @@
 ***
 
 # Topics
-
-* [[Command Line]]
