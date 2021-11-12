@@ -1,4 +1,6 @@
-# **Here are some useful tools:**
+# **Here are some useful tools!**
+
+## System Performance
 
 ### [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) `UI`
 
@@ -27,6 +29,14 @@
 ### [Autoruns](https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns) `UI`
 
 > Displays information about which programs are configured to boot with the computer
+
+## Networking
+
+### TCP View `UI`
+> Displays information about real-time TCP and UDP connections on the host system
+
+### Whois `cmd`
+> Displays useful information regarding a specified IP address such as important contact information and server names
 
 
 
