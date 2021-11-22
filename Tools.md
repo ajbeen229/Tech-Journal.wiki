@@ -32,10 +32,10 @@
 
 ## Networking
 
-### TCP View `UI`
+### [TCP View](https://docs.microsoft.com/en-us/sysinternals/downloads/tcpview) `UI`
 > Displays information about real-time TCP and UDP connections on the host system
 
-### Whois `cmd`
+### [Whois](https://docs.microsoft.com/en-us/sysinternals/downloads/whois) `cmd`
 > Displays useful information regarding a specified IP address such as important contact information and server names
 
 
