@@ -38,6 +38,12 @@
 ### [Whois](https://docs.microsoft.com/en-us/sysinternals/downloads/whois) `cmd`
 > Displays useful information regarding a specified IP address such as important contact information and server names
 
+## Security
+
+### [John the Ripper](https://www.openwall.com/john/)
+
+> Cracks passwords on Linux pretty well as far as I know. I don't know what else to put.
+
 
 
 
