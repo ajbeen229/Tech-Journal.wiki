@@ -40,7 +40,7 @@
 
 ## Security
 
-### [John the Ripper](https://www.openwall.com/john/)
+### [John the Ripper](https://www.openwall.com/john/) `cmd`
 
 > Cracks passwords on Linux pretty well as far as I know. I don't know what else to put.
 
